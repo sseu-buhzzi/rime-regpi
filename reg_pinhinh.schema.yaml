@@ -62,7 +62,7 @@ schema:
   description: 正則拼音（reg_pinhinh）Rime 輸入方案。
   name: 正則拼音
   schema_id: reg_pinhinh
-  version: 0.1.0+38211007
+  version: 0.2.0+38211007
 speller:
   algebra:
     __patch:

@@ -106,8 +106,8 @@
 ```
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 |
 |---|---|---|---|---|---|---|---|---|---|
-| f | m | p | b | r | d | t | n | l |   |
- | i | x | q | j | zh| ch| sh| ni| li|   |
+| f | m | p | b | d | t | n | l | ni|   |
+ | i | x | q | j | zh| ch| sh| r | li|   |
    | 0 | h | k | g | z | c | s |   |   |   |
 | ui|uai| iu|iau| in| ig|ua |uo |ie | u |
  | ei| ai| ou| au| en| eg| a | o |eu |   |
