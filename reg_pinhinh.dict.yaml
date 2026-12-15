@@ -8,7 +8,7 @@
 #
 ---
 name: reg_pinhinh
-version: "0.1"
+version: "0.1.0+38211007"
 sort: by_weight
 use_preset_vocabulary: true
 max_phrase_length: 7
